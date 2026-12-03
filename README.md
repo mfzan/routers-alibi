@@ -11,7 +11,7 @@ until the alibi collapses on one small detail: it *is* the router.
 
 ## The line
 
-> I didn't drop the connection — I was in the kitchen the whole time, nowhere near the router. Wait. I AM the router. I want a lawyer.
+> I didn't drop the connection — I was in the kitchen, nowhere near the router. Wait. I AM the router. I want a lawyer.
 
 ## How to run
 

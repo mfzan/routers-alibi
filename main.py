@@ -11,9 +11,8 @@ Deterministic, standard library only, no network access.
 import os
 
 ENTRY = (
-    "I didn\u2019t drop the connection \u2014 I was in the kitchen the whole "
-    "time, nowhere near the router. Wait. I AM the router. "
-    "I want a lawyer."
+    "I didn\u2019t drop the connection \u2014 I was in the kitchen, nowhere "
+    "near the router. Wait. I AM the router. I want a lawyer."
 )
 
 
